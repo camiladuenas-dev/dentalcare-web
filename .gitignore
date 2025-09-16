@@ -1,0 +1,7 @@
+@"
+target/
+.idea/
+.vscode/
+*.log
+*.iml
+"@" | Out-File -Encoding UTF8 .gitignore
